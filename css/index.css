@@ -1,0 +1,892 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #f9c265;
+    --light-yello: #fcf6e6;
+    --black-color: #191b18;
+    --dark-black-color: #1d1d1d;
+    --gray-color-black: rgba(162, 162, 162, 0.8);
+    --gray-color-white: #191b18b1;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2 {
+    font-size: 3.125rem;
+    font-weight: 600;
+}
+
+h1 span,
+h2 span {
+    color: var(--primary-color);
+    background-color: var(--black-color);
+    border-radius: 100px;
+    font-family:  'Times New Roman', serif;
+    font-weight: 600;
+    font-style: italic;
+    padding: 0px 10px;
+}
+
+p {
+    text-align: justify;
+    color: var(--gray-color-white);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+a {
+    color: var(--black-color);
+    font-weight: 500;
+    padding: 10px 20px;
+    border: var(--black-color) solid 1px;
+    border-radius: 20px;
+}
+
+main span.my-arrow {
+    font-size: 1.5rem;
+}
+
+/* Start of navbar */
+
+nav {
+    position: sticky;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 0;
+    background-color: var(--primary-color);
+    padding-top: 50px;
+}
+
+nav .nav-left {
+    width: 33.3%;
+}
+
+nav .nav-left ul {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    list-style: none;
+    padding: 0px 30px;
+}
+
+nav .nav-left ul li a {
+    color: var(--color);
+    font-weight: 500;
+    border: none;
+}
+
+nav .nav-left ul li a:hover {
+    color: var(--light-yello);
+}
+
+nav .nav-center {
+    width: 33.3%;
+    display: flex;
+    justify-content: center;
+}
+
+nav .nav-center img {
+    width: 20%;
+}
+
+nav .nav-right {
+    width: 33.3%;
+    display: flex;
+    justify-content: center;
+}
+
+nav .nav-right .login-btn {
+    color: var(--black-color);
+    font-weight: 500;
+    padding: 0.3125rem 0.625rem;
+    border: none;
+}
+
+nav .nav-right .signup-btn {
+    color: white;
+    font-weight: 500;
+    background-color: var(--black-color);
+    border-radius: 20px;
+    padding: 0.5rem 0.9375rem;
+}
+
+/* End of navbar */
+
+/* Start of header */
+
+header .header-content {
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3.125rem 15.625rem;
+}
+
+header .header-left {
+    width: 100%;
+}
+
+header .header-left h1 {
+    font-size: 3.75rem;
+    width: 60%;
+    padding-bottom: 1.25rem;
+}
+
+header .header-right {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+}
+
+header .header-right p {
+    width: 90%;
+    padding-bottom: 1.25rem;
+}
+
+header .header-photo img {
+    width: 100%;
+}
+
+/* End of header */
+
+/* Start of main */
+
+/* Start of our numbers */
+
+main #our-numbers {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 6.5rem 6.5rem;
+}
+
+main #our-numbers .our-numbers-card {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+main #our-numbers .our-numbers-card h3 {
+    font-size: 3rem;
+}
+
+main #our-numbers .our-numbers-card p::after {
+    content: " ";
+    height: 1.25rem;
+    border: 1px solid var(--primary-color);
+    opacity: 50%;
+    position: absolute;
+    left: 240%;
+    bottom: 0;
+}
+
+main #our-numbers .our-numbers-card .last::after {
+    border: none;
+}
+
+main #our-numbers .our-numbers-card p {
+    font-size: 1rem;
+    position: relative;
+    color: var(--gray-color-white);
+    font-weight: 600;
+}
+
+/* End of our numbers */
+
+/* Start of we provide */
+
+main #we-provide {
+    background-color: var(--light-yello);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6.25rem 6.25rem;
+}
+
+main #we-provide .we-provide-left {
+    width: 100%;
+    margin: 0px 1.25rem;
+}
+
+main #we-provide .we-provide-left img {
+    width: 100%;
+}
+
+main #we-provide .we-provide-right {
+    width: 50%;
+}
+
+main #we-provide .we-provide-right h2 {
+    width: 90%;
+}
+
+main #we-provide .we-provide-right h2 span {
+    color: var(--black-color);
+    background-color: var(--primary-color);
+    border: 2px solid var(--black-color);
+}
+
+main #we-provide .we-provide-right p {
+    width: 75%;
+    padding-top: 1.25rem;
+}
+
+/* End of we provide */
+
+/* Start of our feautres */
+
+main #our-feautres {
+    background: radial-gradient(circle at center, #fcf6e6 0%, #ffffff 100%);
+    padding: 6.25rem 6.25rem;
+}
+
+main #our-feautres .our-feautres-top {
+    display: flex;
+    justify-content: space-around;
+}
+
+main #our-feautres .our-feautres-top .our-feautres-top-left {
+    background-color: var(--black-color);
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 2.5rem 3.125rem;
+    width: 65%;
+    border-radius: 20px;
+}
+
+main #our-feautres .our-feautres-top .our-feautres-top-left h2 {
+    color: white;
+    width: 60%;
+}
+
+main #our-feautres .our-feautres-top .our-feautres-top-left a {
+    display: flex;
+    align-items: center;
+    background-color: var(--primary-color);
+    margin-top: 3.125rem;
+}
+
+main #our-feautres .our-feautres-top .our-feautres-top-left a .my-arrow {
+    padding: 0px 0.3125rem;
+}
+
+main #our-feautres .our-feautres-bottom {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 3.5625rem;
+}
+
+main #our-feautres .feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    align-content: center;
+    border-radius: 20px;
+    background-color: white;
+    width: 30%;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.1);
+}
+
+main #our-feautres .feature-card .cart-img {
+    align-self: self-start;
+    width: 25%;
+    margin: 1.25rem 1.5625rem;
+}
+
+main #our-feautres .feature-card .cart-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+main #our-feautres .feature-card .cart-content {
+    padding-left: 1.875rem;
+}
+
+main #our-feautres .feature-card .cart-content h3 {
+    font-size: 1.5rem;
+}
+
+main #our-feautres .feature-card .cart-content p {
+    width: 70%;
+    padding: 1.25rem 0px;
+    margin-bottom: 0.625rem;
+}
+
+/* End of our feautres */
+
+/* Start of popular courses */
+
+main #popular-courses {
+    text-align: center;
+    background-color: var(--black-color);
+}
+
+main #popular-courses h2 {
+    width: 100%;
+    color: white;
+    padding-top: 6.25rem;
+}
+
+main #popular-courses h2 span {
+    border: 2px solid var(--primary-color);
+}
+
+main #popular-courses .courses {
+    display: flex;
+    justify-content: space-between;
+    padding: 6.25rem 9.375rem;
+}
+
+main #popular-courses .courses .course-card {
+    border: 1px solid var(--light-yello);
+    border-radius: 20px;
+    background-color: white;
+    width: 30%;
+}
+
+main #popular-courses .courses .course-card .course-card-img {
+    padding: 0.625rem 0px;
+}
+
+main #popular-courses .courses .course-card .course-card-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+main #popular-courses .courses .course-card .rate-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.625rem 1.25rem;
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-left {
+    display: flex;
+    align-items: center;
+
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-left i {
+    padding: 0px 0.1875rem;
+    color: #f9c265;
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-left p {
+    font-weight: 500;
+    font-size: 0.75rem;
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-left p span {
+    color: var(--gray-color-white);
+    opacity: 60%;
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-right {
+    display: flex;
+    align-items: center;
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-right i {
+    padding: 0px 0.3125rem;
+
+}
+
+main #popular-courses .courses .course-card .rate-details .rate-details-right p {
+    font-weight: 500;
+    font-size: 0.75rem;
+    opacity: 60%;
+}
+
+main #popular-courses .courses .course-card .cart-title {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 90%;
+    padding: 0.625rem 1.5625rem;
+}
+
+main #popular-courses .courses .course-card .cart-title h3 {
+    font-weight: 700;
+    text-align: start;
+
+}
+
+main #popular-courses .courses .course-card .cart-title a {
+    margin: 1.25rem 0px;
+}
+
+main #popular-courses .courses .course-card .cart-title a.course-btn-2 {
+    background-color: var(--primary-color);
+}
+
+/* End of popular courses */
+
+/* Start of start learning */
+
+main #start-learning {
+    display: flex;
+    padding: 3.125rem 6.25rem;
+}
+
+main #start-learning .start-learning-left h2 {
+    color: var(--black-color);
+    width: 80%;
+    padding-top: 2.5rem;
+}
+
+main #start-learning .start-learning-left h2 span {
+    color: var(--black-color);
+    border: 2px solid var(--black-color);
+    background-color: var(--primary-color);
+}
+
+main #start-learning .start-learning-left p {
+    width: 65%;
+    padding: 1.25rem 0px;
+    margin-bottom: 0.625rem;
+}
+
+main #start-learning .start-learning-left ul {
+    list-style: none;
+}
+
+main #start-learning .start-learning-left ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.625rem;
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+main #start-learning .start-learning-left ul li i {
+    color: var(--primary-color);
+    background-color: var(--black-color);
+    border-radius: 50%;
+    border: 1px solid var(--primary-color);
+    margin-right: 0.625rem;
+}
+
+main #start-learning .start-learning-right {
+    width: 70%;
+}
+
+main #start-learning .start-learning-right img {
+    width: 100%;
+}
+
+/* End of start learning */
+
+/* Start of ready to start */
+
+main #ready-to-start {
+    background: #ffffff;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 50%, rgba(252, 246, 230, 1) 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main #ready-to-start .ready-to-start-cart {
+    background-color: var(--primary-color);
+    width: 80%;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 0px 3.125rem;
+}
+
+main #ready-to-start .ready-to-start-cart .ready-to-start-left {
+    width: 40%;
+}
+
+main #ready-to-start .ready-to-start-cart .ready-to-start-left img {
+    width: 100%;
+    border-radius: 30px;
+}
+
+main #ready-to-start .ready-to-start-cart .ready-to-start-right {
+    padding: 3.125rem 0px;
+}
+
+main #ready-to-start .ready-to-start-cart .ready-to-start-right h2 {
+    font-size: 2.5rem;
+    width: 100%;
+    padding-top: 2.5rem;
+}
+main #ready-to-start .ready-to-start-cart .ready-to-start-right h2 span {
+    background-color: transparent;
+    color: var(--black-color);
+}
+
+main #ready-to-start .ready-to-start-cart .ready-to-start-right p {
+    width: 70%;
+    padding: 1.25rem 0px;
+    margin-bottom: 0.625rem;
+}
+
+main #ready-to-start .ready-to-start-cart .ready-to-start-right a {
+    color: var(--primary-color);
+    padding: 0.9375rem 1.875rem;
+    background-color: var(--black-color);
+    border-radius: 30px;
+    margin-top: 3.125rem;
+}
+
+/* End of ready to start */
+
+/* Start of try learning */
+
+main #try-learning {
+    background-color: var(--light-yello);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3.125rem;
+}
+
+main #try-learning h2 {
+    width: 30%;
+    padding-top: 2.5rem;
+}
+
+main #try-learning h2 span {
+    color: var(--black-color);
+    border: 2px solid var(--black-color);
+    background-color: var(--primary-color);
+}
+
+main #try-learning .stores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main #try-learning .stores a {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-size: 0.875rem;
+    padding: 0.3125rem 0.3125rem;
+    background-color: var(--black-color);
+    border-radius: 10px;
+    margin: 1.25rem 0.625rem;
+}
+
+main #try-learning .stores a img {
+    width: 25%;
+}
+
+main #try-learning .stores .stores-btn .btn-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+main #try-learning .stores .stores-btn .btn-content span {
+    font-size: 0.5rem;
+}
+
+/* End of try learning */
+
+/* End of main */
+
+/* Start of footer */
+
+footer {
+    background-color: var(--light-yello);
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+footer .footer-content {
+    background-color: var(--black-color);
+    width: 85%;
+    border-radius: 30px 30px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.5rem 0px;
+}
+
+footer .footer-content .footer-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 3.125rem 3.125rem 1.25rem;
+}
+
+footer .footer-content .footer-top-left {
+    width: 30%;
+    text-align: justify;
+}
+
+footer .footer-content .footer-top-left img {
+    width: 40%;
+}
+
+footer .footer-content .footer-top-left p {
+    padding: 1.25rem 0px;
+    color: var(--gray-color-black);
+    width: 95%;
+}
+
+footer .footer-content .footer-top-right {
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+}
+
+footer .footer-content .footer-top-right .footer-ul p {
+    font-weight: 600;
+    color: white;
+    font-size: 1rem;
+}
+
+footer .footer-content .footer-top-right .footer-ul ul {
+    list-style: none;
+    padding: 0.625rem 0px;
+}
+
+footer .footer-content .footer-top-right .footer-ul ul li {
+    padding: 0.5rem 0px;
+}
+
+footer .footer-content .footer-top-right .footer-ul ul li a {
+    color: var(--gray-color-black);
+    padding: 0px;
+    font-size: 0.875rem;
+    border: none;
+
+}
+
+footer .footer-content .footer-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.875rem 3.125rem;
+    font-size: 0.75rem;
+}
+
+footer .footer-content .footer-bottom .footer-bottom-left p {
+    color: var(--gray-color-black);
+}
+
+footer .footer-content .footer-bottom .footer-bottom-right a {
+    color: var(--gray-color-black);
+    border: none;
+}
+
+/* End of footer */
+
+/* Start of media queries */
+
+@media screen and (max-width: 1200px) {
+    :root {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    :root {
+        font-size: 12px;
+    }
+
+    header .header-content {
+        padding: 1.25rem 3.125rem;
+    }
+
+    main #we-provide,
+    main #our-feautres .our-feautres-top,
+    main #our-feautres .our-feautres-bottom,
+    main #popular-courses .courses,
+    main #start-learning,
+    footer .footer-content .footer-top {
+        flex-direction: column;
+    }
+
+    main #ready-to-start .ready-to-start-cart {
+        width: 90%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main #our-numbers {
+        flex-wrap: wrap;
+    }
+
+    main #our-numbers .our-numbers-card {
+        width: 50%;
+    }
+
+    main #our-numbers .our-numbers-card p::after {
+        display: none;
+    }
+
+    main #our-feautres .feature-card {
+        margin: 10px 0px;
+    }
+
+    main #our-feautres .our-feautres-bottom {
+        margin: 0px;
+    }
+
+    main #we-provide .we-provide-right,
+    main #our-feautres .our-feautres-top .our-feautres-top-left,
+    main #our-feautres .feature-card,
+    main #start-learning .start-learning-right,
+    footer .footer-content .footer-top-left,
+    footer .footer-content .footer-top-right {
+        width: 100%;
+    }
+
+    main #try-learning h2 {
+        width: 70%;
+    }
+
+    main #popular-courses .courses .course-card {
+        width: 80%;
+        margin-bottom: 1.875rem;
+    }
+
+    main #popular-courses .courses {
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    :root {
+        font-size: 10px;
+        text-align: center !important;
+    }
+
+    nav {
+        font-size: 0.8rem;
+        justify-content: space-between;
+
+    }
+
+    nav .nav-left {
+        width: 20%;
+
+    }
+
+    nav .nav-left ul {
+        justify-content: space-around;
+        align-items: start;
+        padding: 0px 0px;
+    }
+
+    nav .nav-center img {
+        width: 40%;
+    }
+
+    nav .nav-center {
+        justify-content: end;
+    }
+
+    header .header-content {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    header .header-left {
+        width: 80%;
+    }
+
+    header .header-left h1 {
+        width: 100%;
+
+    }
+
+    main #our-numbers .our-numbers-card {
+        width: 100%;
+        margin: 2.5rem 0px;
+    }
+
+    main #our-numbers .our-numbers-card h3 {
+        font-size: 4rem;
+    }
+
+    main #we-provide .we-provide-right p,
+    main #we-provide .we-provide-right h2,
+    main #our-feautres .our-feautres-top .our-feautres-top-left h2,
+    main #start-learning .start-learning-left h2,
+    main #start-learning .start-learning-left p,
+    main #ready-to-start .ready-to-start-cart .ready-to-start-right p {
+        width: 100%;
+    }
+
+    main #our-feautres .feature-card .cart-content p {
+        width: 90%;
+    }
+
+    main #ready-to-start .ready-to-start-cart {
+        width: 80%;
+        justify-content: center;
+        align-items: center;
+        padding: 0px 20px;
+    }
+
+    main #ready-to-start .ready-to-start-cart .ready-to-start-left {
+        width: 80%;
+    }
+
+    main #ready-to-start .ready-to-start-cart .ready-to-start-right {
+        width: 80%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main #our-numbers .our-numbers-card p::after {
+        display: none;
+    }
+
+    main #popular-courses .courses .course-card {
+        width: 100%;
+    }
+
+    footer .footer-content .footer-top-right {
+        flex-direction: column;
+        text-align: start;
+        
+    }
+    footer .footer-content {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    footer .footer-content .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+/* End of media queries */
